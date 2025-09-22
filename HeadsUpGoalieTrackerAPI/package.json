@@ -1,0 +1,26 @@
+{
+  "name": "heads-up-goalie-tracker-api",
+  "version": "1.0.0",
+  "description": "Firebase backend for Heads Up Goalie Tracker app",
+  "main": "index.js",
+  "scripts": {
+    "serve": "firebase emulators:start",
+    "deploy": "firebase deploy",
+    "build": "npm run build:functions",
+    "build:functions": "cd functions && npm run build",
+    "test": "npm run test:functions",
+    "test:functions": "cd functions && npm test"
+  },
+  "keywords": [
+    "firebase",
+    "goalie",
+    "hockey",
+    "tracking",
+    "stats"
+  ],
+  "author": "Heads Up Goalie Tracker",
+  "license": "MIT",
+  "devDependencies": {
+    "firebase-tools": "^12.9.1"
+  }
+}
